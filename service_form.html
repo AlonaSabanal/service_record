@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Record Form - MGB</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .document-page {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            background: #fff;
+            padding: 15mm;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header Layout */
+        .header-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 10px;
+            position: relative;
+        }
+
+        .logo-box {
+            position: absolute;
+            left: 10px;
+        }
+
+        .logo-box img {
+            width: 75px;
+            height: auto;
+        }
+
+        .header-text {
+            text-align: center;
+            line-height: 1.2;
+        }
+
+        .header-text p {
+            margin: 0;
+            font-size: 13px;
+        }
+
+        .header-text h3 {
+            margin: 3px 0;
+            font-size: 16px;
+            text-transform: uppercase;
+        }
+
+        .form-title {
+            text-align: center;
+            margin: 15px 0;
+        }
+
+        .form-title h2 {
+            text-transform: uppercase;
+            text-decoration: underline;
+            margin: 0;
+            font-size: 20px;
+        }
+
+        /* Personal Data Section */
+        .personal-info {
+            font-size: 12px;
+            margin-top: 10px;
+        }
+
+        .row {
+            display: flex;
+            align-items: flex-end;
+            margin-bottom: 10px;
+        }
+
+        .label {
+            font-weight: bold;
+            margin-right: 10px;
+            white-space: nowrap;
+        }
+
+        .underline-input {
+            border: none;
+            border-bottom: 1px solid #000;
+            flex-grow: 1;
+            padding: 0 5px;
+            font-size: 13px;
+            outline: none;
+        }
+
+        .sub-label {
+            display: block;
+            font-size: 10px;
+            text-align: center;
+            margin-top: 2px;
+        }
+
+        .col-group {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            margin: 0 5px;
+        }
+
+        /* Upper Certification Text */
+        .certification-box {
+            margin: 15px 0 10px 0;
+            font-size: 12.5px;
+            text-align: justify;
+            line-height: 1.4;
+        }
+
+        /* Table Styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 10px;
+        }
+
+        th, td {
+            border: 1px solid #000;
+            padding: 4px 2px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #fff;
+            font-weight: bold;
+        }
+
+        .empty-row td {
+            height: 22px;
+        }
+
+        /* FOOTER SECTION */
+        .footer-section {
+            margin-top: 20px;
+            font-size: 12.5px;
+        }
+
+        .footer-note {
+            text-align: justify;
+            margin-bottom: 30px;
+            line-height: 1.4;
+        }
+
+        .signature-container {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 40px;
+        }
+
+        .sig-block {
+            width: 45%;
+            text-align: center;
+        }
+
+        .sig-line {
+            border-top: 1px solid #000;
+            margin-top: 45px;
+            font-weight: bold;
+            text-transform: uppercase;
+            padding-top: 2px;
+        }
+
+        .sig-title {
+            font-size: 11px;
+            display: block;
+        }
+
+        @media print {
+            body { background: none; padding: 0; }
+            .document-page { box-shadow: none; margin: 0; width: 100%; }
+            .no-print { display: none; }
+        }
+
+        .no-print {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="no-print">
+        <button onclick="window.print()" style="padding: 10px 20px; cursor: pointer; font-weight: bold;">PRINT SERVICE RECORD</button>
+    </div>
+
+    <div class="document-page">
+        <div class="header-container">
+            <div class="logo-box">
+                <img src="mgb.png" alt="Logo">
+            </div>
+            <div class="header-text">
+                <p>Republic of the Philippines</p>
+                <p>Department of Environment and Natural Resources</p>
+                <h3>MINES AND GEOSCIENCES BUREAU</h3>
+                <p>Regional Office No. X</p>
+            </div>
+        </div>
+
+        <div class="form-title">
+            <h2>SERVICE RECORD</h2>
+            <p style="font-size: 11px; margin: 2px;">(To be accomplished by Employer)</p>
+        </div>
+
+        <div class="personal-info">
+            <div class="row">
+                <span class="label">NAME:</span>
+                <div class="col-group">
+                    <input type="text" class="underline-input" value="">
+                    <span class="sub-label">(Surname)</span>
+                </div>
+                <div class="col-group">
+                    <input type="text" class="underline-input" value="">
+                    <span class="sub-label">(Name)</span>
+                </div>
+                <div class="col-group">
+                    <input type="text" class="underline-input" value="">
+                    <span class="sub-label">Middle Name</span>
+                </div>
+                <span style="font-size: 10px; font-style: italic; width: 180px; line-height: 1;">(If married woman, give also full maiden name)</span>
+            </div>
+
+            <div class="row">
+                <span class="label">BIRTH:</span>
+                <div style="width: 200px;">
+                    <input type="text" class="underline-input" style="width: 100%;" value="">
+                </div>
+                <span style="font-size: 10px; margin-left: 10px;">(Data herein should be checked from birth or baptismal certificate or other reliable documents)</span>
+            </div>
+
+            <div class="row">
+                <span class="label">PLACE OF BIRTH:</span>
+                <input type="text" class="underline-input" value="">
+            </div>
+        </div>
+
+        <div class="certification-box">
+            This is to certify that the employee named above actually rendered services in the office as shown by the service record below, each line of which is supported by appointment and other papers actually issued by this office and approved by the authorities concerned.
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th colspan="2">SERVICE<br>(Inclusive Dates)</th>
+                    <th colspan="4">RECORD OF APPOINTMENT</th>
+                    <th colspan="2">OFFICE ENTITY/DIVISION</th>
+                    <th rowspan="2">LEAVE of<br>Absence<br>w/o Pay</th>
+                    <th rowspan="2">Separation<br>Date</th>
+                </tr>
+                <tr>
+                    <th style="width: 80px;">From</th>
+                    <th style="width: 80px;">To</th>
+                    <th style="width: 40px;">Rank</th>
+                    <th>Designation</th>
+                    <th style="width: 60px;">Status</th>
+                    <th style="width: 80px;">Monthly<br>Base Pay</th>
+                    <th>Station/Place</th>
+                    <th>Branch</th>
+                </tr>
+            </thead>
+            <tbody>
+                <script>
+                    for(let i=0; i<16; i++) {
+                        document.write('<tr class="empty-row"><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>');
+                    }
+                </script>
+            </tbody>
+        </table>
+
+        <div class="footer-section">
+            <div class="footer-note">
+                Issued in compliance with Executive Order No. 54 dated August 10, 1954 and in accordance with Circular No. 58 of the Civil Service Commission.
+            </div>
+
+            <div class="signature-container">
+                <div class="sig-block">
+                    <p style="text-align: left; margin: 0;">Prepared by:</p>
+                    <div class="sig-line">NAME OF PREPARER</div>
+                    <span class="sig-title">Administrative Assistant</span>
+                </div>
+                <div class="sig-block">
+                    <p style="text-align: left; margin: 0;">Certified Correct:</p>
+                    <div class="sig-line">NAME OF SIGNATORY</div>
+                    <span class="sig-title">Chief, Administrative Division</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
